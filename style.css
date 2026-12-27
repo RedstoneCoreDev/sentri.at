@@ -256,6 +256,12 @@ img {
     background-color: var(--bg-surface-alt);
 }
 
+.feature-section hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin: 1.25rem 0 2rem;
+}
+
 .feature-grid {
     width: 100%;
     display: grid;
