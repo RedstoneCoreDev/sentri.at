@@ -423,6 +423,15 @@ img {
     max-width: 18rem;
 }
 
+.footer-brand-desc a {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-brand-desc a:hover {
+    text-decoration: underline;
+}
+
 .footer-col-title {
     font-size: 0.85rem;
     font-weight: 700;
@@ -449,6 +458,7 @@ img {
 
 .footer-links a:hover {
     color: var(--text-primary);
+    text-decoration: underline;
 }
 
 .footer-copyright {
