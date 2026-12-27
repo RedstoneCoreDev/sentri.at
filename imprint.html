@@ -1,0 +1,85 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        {% include head.html %}
+        <title>Sentri Linux - Imprint</title>
+    </head>
+    <body>
+
+        <header class="site-header" id="top">
+            <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Sentri Linux Home">
+                <div class="brand-mark">
+                <img src="/images/logo.svg" alt="Sentri Linux logo" class="brand-logo-img" />
+                </div>
+                <span class="brand-name">Sentri Linux</span>
+            </a>
+
+            <nav id="navLinks" class="nav-links" aria-label="Section Navigation">
+                <a href="/">Homepage</a>
+                <a href="/about">About</a>
+                <a href="#page-top">Top</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="navToggle" class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+                <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme" title="Toggle theme">
+                <svg id="iconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41-1.41" />
+                </svg>
+                <svg id="iconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+                </button>
+            </div>
+            </div>
+        </header>
+
+        <main id="page-top">
+            <section class="feature-section">
+            <div class="container">
+                <h1 class="section-art-title title-plain">Imprint</h1>
+                <hr>
+
+                <p class="section-line">Information pursuant to § 25 Austrian Media Act (MedienG) for sentri.at.</p>
+
+                <p class="section-line"><strong>Work in Progress:</strong> This website is currently under construction and incomplete. Pages, documentation, and details may change or are missing.</p>
+
+                <h2>Media Owner</h2>
+                <p class="section-line">
+                    Media Owner, "Medieninhaber": Tobias Schuh<br>
+                    Böheimkirchen, Austria<br>
+                    Email: <a class="email" href="mailto:contact@sentri.at">contact@sentri.at</a>
+                </p>
+
+                <h2>Purpose of this Website</h2>
+                    <p class="section-line">This website serves solely as a free, non-commercial informational showcase and documentation hub for the open-source <strong>Sentri Linux</strong> project and its components.</p>
+                    <p class="section-line">As used on this website, <strong>"Sentri Linux"</strong> refers strictly and exclusively to the operating system itself and all components created by and for it by me (RedstoneCoreDev), with no affiliation to any other companies, trademarks, or third-party entities of similar name.</p>
+
+                <h2>Technical Details</h2>
+                <p class="section-line">
+                    Hosting: GitHub Pages<br>
+                    Domain Registrar: Hetzner Online GmbH<br>
+                    DNS: Cloudflare<br>
+                    Email Service: Cloudflare Email Routing
+                </p>
+
+                <h2>Liability for Links</h2>
+                <p class="section-line">All content is provided as-is for informational purposes. No liability is accepted for the content of external websites linked from this site; the respective operators are solely responsible for their linked pages.</p>
+            </div>
+            </section>
+        </main>
+
+        {% include footer.html %}
+        {% include script.html %}
+    </body>
+</html>
