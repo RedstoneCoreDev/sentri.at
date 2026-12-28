@@ -441,13 +441,15 @@ img {
     margin-bottom: 0.85rem;
 }
 
-.email {
-    text-decoration: none;
+.section-line a {
+    color: var(--accent-sentri);
+    text-decoration: underline;
+    text-underline-offset: 2px;
     font-weight: 500;
 }
 
-.email:hover {
-    text-decoration: underline;
+.section-line a:hover {
+    filter: brightness(1.15);
 }
 
 .footer-links {
