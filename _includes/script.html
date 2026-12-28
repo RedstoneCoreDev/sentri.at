@@ -30,51 +30,40 @@ function applyTheme(theme) {
     const nextTheme = theme === 'light' ? 'light' : 'dark';
     root.setAttribute('data-theme', nextTheme);
     if (iconSun && iconMoon) {
-    iconSun.style.display = nextTheme === 'dark' ? 'block' : 'none';
-    iconMoon.style.display = nextTheme === 'light' ? 'block' : 'none';
-    }
-    try {
-    localStorage.setItem('sentri-theme', nextTheme);
-    } catch (err) {
-    // Ignore storage errors in restricted environments
+        iconSun.style.display = nextTheme === 'dark' ? 'block' : 'none';
+        iconMoon.style.display = nextTheme === 'light' ? 'block' : 'none';
     }
 }
 
-let savedTheme = 'dark';
-try {
-    savedTheme = localStorage.getItem('sentri-theme') || 'dark';
-} catch (err) {
-    savedTheme = 'dark';
-}
-applyTheme(savedTheme);
+applyTheme('dark');
 
 if (toggleBtn) {
     toggleBtn.addEventListener('click', function () {
-    const current = root.getAttribute('data-theme');
-    applyTheme(current === 'dark' ? 'light' : 'dark');
+        const current = root.getAttribute('data-theme');
+        applyTheme(current === 'dark' ? 'light' : 'dark');
     });
 }
 
 document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
     anchor.addEventListener('click', function (e) {
-    const targetId = anchor.getAttribute('href');
-    if (!targetId || targetId === '#') return;
+        const targetId = anchor.getAttribute('href');
+        if (!targetId || targetId === '#') return;
 
-    if (targetId === '#page-top') {
-        e.preventDefault();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
-    }
+        if (targetId === '#page-top') {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+        }
 
-    const targetEl = document.querySelector(targetId);
-    if (targetEl) {
-        e.preventDefault();
-        targetEl.scrollIntoView({
-        behavior: 'smooth',
-        block: 'center',
-        inline: 'nearest'
-        });
-    }
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({
+                behavior: 'smooth',
+                block: 'center',
+                inline: 'nearest'
+            });
+        }
     });
 });
 })();
