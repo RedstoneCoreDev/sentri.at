@@ -1,0 +1,110 @@
+.release-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.9rem 1rem;
+    border-top: 1px solid var(--border-hairline);
+}
+
+.release-row > div:first-child {
+    margin-right: auto;
+}
+
+.release-row:last-of-type {
+    border-bottom: 1px solid var(--border-hairline);
+}
+
+.release-row:nth-of-type(even) {
+    background-color: var(--bg-surface-alt);
+}
+
+.release-row p {
+    margin: 0.2rem 0 0;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.download-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.download-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 0.35rem);
+    min-width: 11.5rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    overflow: hidden;
+    z-index: 20;
+}
+
+.download-dropdown.is-open .download-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.download-menu a {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-hairline);
+    white-space: nowrap;
+}
+
+.download-menu a:last-child {
+    border-bottom: none;
+}
+
+.download-menu a:hover {
+    background-color: var(--bg-hover);
+}
+
+.download-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+}
+
+.download-caret {
+    transition: transform 0.15s ease;
+    flex-shrink: 0;
+}
+
+.download-dropdown.is-open .download-caret {
+    transform: rotate(180deg);
+}
+
+@media (max-width: 540px) {
+    .download-dropdown,
+    .download-dropdown .download-toggle {
+        width: 100%;
+    }
+
+    .download-menu {
+        position: static;
+        margin-top: 0.35rem;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 700px) {
+    .release-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .release-row > div:first-child {
+        margin-right: 0;
+    }
+
+    .release-row .btn {
+        width: 100%;
+    }
+}
+

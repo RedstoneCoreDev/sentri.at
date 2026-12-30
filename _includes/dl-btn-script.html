@@ -1,0 +1,19 @@
+<script>
+document.addEventListener("click", function (e) {
+    const toggle = e.target.closest(".download-toggle");
+    const clickedDropdown = e.target.closest(".download-dropdown");
+
+    document.querySelectorAll(".download-dropdown.is-open").forEach(function (openDropdown) {
+        if (openDropdown !== clickedDropdown) {
+            openDropdown.classList.remove("is-open");
+            const btn = openDropdown.querySelector(".download-toggle");
+            if (btn) btn.setAttribute("aria-expanded", "false");
+        }
+    });
+
+    if (toggle && clickedDropdown) {
+        const isOpen = clickedDropdown.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    }
+});
+</script>
