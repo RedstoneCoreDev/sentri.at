@@ -4,10 +4,11 @@ This is the GitHub Repository of the Website [sentri.at](https://sentri.at) for 
 
 [sentri.at](https://sentri.at) uses GitHub Pages with Jekyll.
 
-Links for more details:
+## GitHub Repository
+[Sentri-Linux](https://github.com/RedstoneCoreDev/Sentri-Linux)
 
-- [Imprint](https://sentri.at/imprint)
-- [About](https://sentri.at/about)
+## Download
+[Releases tab on GitHub](https://github.com/RedstoneCoreDev/Sentri-Linux/releases/)
+[Download Releases on the Website](https://sentri.at/download)
 
-Note:
-Sentri Linux is still in early development and is being developed by a single developer.
+[About Sentri Linux](https://sentri.at/about)
